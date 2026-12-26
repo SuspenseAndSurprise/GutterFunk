@@ -3,6 +3,9 @@
 ## 1.0.0-rc.2, 23 December 2026
 
 **New**
+- Ray tracing on phones. RAYS was for computers, now it is for every device that can draw it. OFF, LOW (only the floor), MEDIUM (also real shadows, and the ball and pins shine) or HIGH (everything). It starts OFF, the game remembers your choice, and turns it off by itself if it did not start well
+- A SPEED TEST under DISPLAY. It plays the same throw with different settings and tells you which QUALITY and RAYS suit your device. Short, one lane, or everything. Nothing in it counts
+- An FPS switch under DISPLAY: how many pictures per second you get
 - Online leaderboard for Turf War: all time, this week, today and your personal best. No account, only a nickname if you want your score on it. Kevin and the other rivals are already on it, but you only see their names once you have met them
 - Share your score with a friend
 - A new main menu: three picture cards, and then one window with your name, the lanes as pictures, and START. There is also a page that explains how to play
@@ -18,6 +21,9 @@
 - The website also hides more things that should not be there. Some need a keyboard, some need patience
 
 **Better**
+- Smoother after the pins fall, on every device. The game was checking whether pins touched parts of the lane that were nowhere near them. They still fall exactly the same
+- No more short pause when a new frame starts
+- On phones, the cards with your speed, READY and your cans sit right under the buttons now
 - The steps of a throw are numbered above the bars, and the one you are doing lights up. The right mouse button now curves the ball
 - Everything explains itself: point at a card or at something on the lane (tap it on a phone) to read what it does. On a phone you tap a card to use it, and hold it to read it. An active power-up or power-down stays on screen
 - Saving your score and telling a friend are now two clearly different buttons
